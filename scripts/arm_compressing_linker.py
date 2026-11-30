@@ -3,7 +3,7 @@
 '''
 Rewrite Laqieer's compressing linker to prevent excessive file I/O.
 
-"""
+'''
 
 import getopt
 import os
